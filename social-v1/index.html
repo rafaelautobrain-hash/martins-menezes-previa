@@ -1,0 +1,65 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Social Identity System V1 · prévia interna</title>
+<style>
+@font-face{font-family:'Marcellus';src:url(fonts/marcellus-latin.woff2)}
+@font-face{font-family:'Hanken Grotesk';src:url(fonts/hanken-grotesk-latin.woff2);font-weight:100 900}
+:root{--navy:#1B2D55;--teal:#157068;--paper:#F4F5F6;--ink:#111B33;--line:#D8DEE4}
+*{box-sizing:border-box}body{margin:0;font-family:'Hanken Grotesk',sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+.faixa{background:#fff;border-bottom:3px solid #B42318;color:#B42318;font-weight:800;font-size:13px;letter-spacing:.08em;padding:10px 5vw;text-transform:uppercase}
+header{background:var(--navy);color:#fff;padding:36px 5vw}header h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(28px,5vw,44px);margin:0 0 8px;line-height:1.1}header p{margin:4px 0;opacity:.9;max-width:70ch}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw;display:flex;gap:6px 18px;flex-wrap:wrap;z-index:5}nav a{color:var(--navy);font-weight:600;text-decoration:none;font-size:15px;padding:4px 0}
+section{padding:44px 5vw;max-width:1400px;margin:auto}h2{font-family:Marcellus,serif;font-weight:400;font-size:clamp(24px,4vw,32px);margin:0 0 6px;line-height:1.15}
+.st{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}p{max-width:75ch}
+.row{display:flex;gap:16px;overflow-x:auto;padding:16px 0 8px;-webkit-overflow-scrolling:touch}.row figure{margin:0;flex:none}.row img{display:block;height:480px;width:auto;border:1px solid var(--line);background:#fff}
+.row.s img{height:340px}.row.q img{height:240px}figcaption{font-size:13px;color:#44506A;margin-top:6px;max-width:260px}
+.feed{max-width:430px;margin:18px auto 0;background:#fff;border:1px solid var(--line);padding:18px 16px 24px}
+.feed .cab{display:flex;gap:18px;align-items:center}.feed .cab img{width:84px;height:84px;border-radius:50%;border:1px solid var(--line);flex:none}
+.feed .nome{font-weight:700;font-size:15px}.feed .bio{font-size:14px;white-space:pre-line;margin:10px 0 0;line-height:1.4}.feed .cat{color:#44506A;font-size:13px}
+.hls{display:flex;gap:14px;overflow-x:auto;margin:16px 0}.h{flex:none;width:68px;text-align:center}.h img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center 50%;border:2px solid var(--line)}.h b{display:block;font-size:11px;font-weight:600;margin-top:4px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}.t{position:relative;aspect-ratio:3/4;overflow:hidden;background:#E6E8EC}.t img{width:100%;height:100%;object-fit:cover;display:block}
+.t span{position:absolute;left:4px;top:4px;background:rgba(14,24,48,.85);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;letter-spacing:.04em}.t.vazio span{background:none;color:#8A93A5;left:0;right:0;text-align:center;top:46%;bottom:auto}
+.sim{font-size:12px;color:#B42318;font-weight:800;letter-spacing:.08em;text-align:center;margin-bottom:8px}
+.cores{display:flex;gap:10px;flex-wrap:wrap}.cores div{width:110px;font-size:12px}.cores i{display:block;height:56px;border:1px solid var(--line);margin-bottom:4px}
+.nota{background:#fff;border-left:4px solid var(--teal);padding:12px 16px;margin:14px 0;font-size:15px}.nota.r{border-color:#B42318}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+@media(max-width:640px){section{padding:32px 5vw}.row img{height:400px}.row.s img{height:300px}}
+</style></head><body>
+<div class="faixa">Prévia interna para avaliação visual · nada foi aprovado · não é a conta real do Instagram</div>
+<header><h1>Martins Menezes Social System V1</h1><p>Institucional comercial premium. Execução 06 (produção) e 07 (prévia). Todo o material é proposta da AutoBrain, aguardando avaliação.</p><p>Versão pública: as fotos reais das pessoas foram substituídas por placeholders porque ainda não há autorização de imagem confirmada. A versão completa existe só localmente.</p></header>
+<nav><a href="#feed">Feed simulado</a><a href="#car">Carrossel</a><a href="#dest">Destaques</a><a href="#av">Avatares</a><a href="#reels">Capas de Reels</a><a href="#tpl">Templates</a><a href="#estado">Estado e limites</a></nav>
+
+<section id="feed"><span class="st">Simulação</span><h2>Como o perfil ficaria</h2><p>Montagem ilustrativa com as peças propostas. Não há números de seguidores nem posts reais.</p>
+<div class="feed"><div class="sim">SIMULAÇÃO · NÃO É A CONTA REAL</div>
+<div class="cab"><img src="img/avatar-A-claro.png" alt="Avatar"><div><div class="nome">Martins Menezes | Limpeza Pós-Obra RJ</div><div class="cat">Produto/serviço</div></div></div>
+<div class="bio">🧼 Limpeza pós-obra e cuidados com imóveis
+✨ Cuidado em cada detalhe
+📍 RJ e região de atendimento
+📲 Solicite seu orçamento 👇</div>
+<div class="hls"><div class="h"><img src="img/hl-1-servicos.png" alt="Serviços"><b>Serviços</b></div><div class="h"><img src="img/hl-2-antes-depois.png" alt="Antes e Depois"><b>Antes e Depois</b></div><div class="h"><img src="img/hl-3-equipe.png" alt="Equipe"><b>Equipe</b></div><div class="h"><img src="img/hl-4-orcamentos.png" alt="Orçamentos"><b>Orçamentos</b></div><div class="h"><img src="img/hl-5-avaliacoes.png" alt="Avaliações"><b>Avaliações</b></div></div><div class="grade"><div class="t"><img src="img/slide-01.png" alt="Carrossel (capa)"><span>Carrossel (capa)</span></div><div class="t"><img src="img/reel-1-o-detalhe-que-faz-diferenca.png" alt="Reel"><span>Reel</span></div><div class="t"><img src="img/reel-2-nossa-equipe-em-acao.png" alt="Reel"><span>Reel</span></div><div class="t"><img src="img/reel-3-da-obra-ao-imovel-pronto.png" alt="Reel"><span>Reel</span></div><div class="t vazio"><span>próxima publicação</span></div><div class="t vazio"><span>próxima publicação</span></div></div></div></section>
+
+<section id="car"><span class="st">Renderizado · aguarda avaliação</span><h2>Carrossel "Sua obra terminou. Sua casa ainda não está pronta."</h2>
+<div class="row"><figure class=""><img src="img/slide-01.png" alt="01 Gancho" loading="lazy"><figcaption>01 Gancho</figcaption></figure><figure class=""><img src="img/slide-02.png" alt="02 Problema" loading="lazy"><figcaption>02 Problema</figcaption></figure><figure class=""><img src="img/slide-03.png" alt="03 Educação" loading="lazy"><figcaption>03 Educação</figcaption></figure><figure class=""><img src="img/slide-04.png" alt="04 Valor" loading="lazy"><figcaption>04 Valor</figcaption></figure><figure class=""><img src="img/slide-05.png" alt="05 Conversão" loading="lazy"><figcaption>05 Conversão</figcaption></figure></div></section>
+
+<section id="dest"><span class="st">Proposta</span><h2>Cinco capas de destaque</h2>
+<div class="row q"><figure class=""><img src="img/hl-1-servicos.png" alt="Serviços" loading="lazy"><figcaption>Serviços</figcaption></figure><figure class=""><img src="img/hl-2-antes-depois.png" alt="Antes e Depois" loading="lazy"><figcaption>Antes e Depois</figcaption></figure><figure class=""><img src="img/hl-3-equipe.png" alt="Equipe" loading="lazy"><figcaption>Equipe</figcaption></figure><figure class=""><img src="img/hl-4-orcamentos.png" alt="Orçamentos" loading="lazy"><figcaption>Orçamentos</figcaption></figure><figure class=""><img src="img/hl-5-avaliacoes.png" alt="Avaliações" loading="lazy"><figcaption>Avaliações</figcaption></figure></div><p>Avaliações e Antes e Depois só entram no perfil quando houver depoimento e obra real autorizados.</p></section>
+
+<section id="av"><span class="st">Proposta</span><h2>Avatares</h2><div class="row q"><figure class=""><img src="img/avatar-A-claro.png" alt="Avatar A (recomendado)" loading="lazy"><figcaption>Avatar A (recomendado)</figcaption></figure><figure class=""><img src="img/avatar-B-marinho.png" alt="Avatar B" loading="lazy"><figcaption>Avatar B</figcaption></figure></div></section>
+
+<section id="reels"><span class="st">Proposta · frames a confirmar</span><h2>Três capas de Reels</h2>
+<div class="row s"><figure class=""><img src="img/reel-1-o-detalhe-que-faz-diferenca.png" alt="Dica rápida · O detalhe que faz diferença" loading="lazy"><figcaption>Dica rápida · O detalhe que faz diferença</figcaption></figure><figure class=""><img src="img/reel-2-nossa-equipe-em-acao.png" alt="Equipe em ação · Nossa equipe em ação" loading="lazy"><figcaption>Equipe em ação · Nossa equipe em ação</figcaption></figure><figure class=""><img src="img/reel-3-da-obra-ao-imovel-pronto.png" alt="Serviços · Da obra ao imóvel pronto" loading="lazy"><figcaption>Serviços · Da obra ao imóvel pronto</figcaption></figure></div>
+<div class="nota">As imagens de fundo são fotos reais usadas como espaço do frame. A associação a um vídeo específico depende do Belino.</div></section>
+
+<section id="tpl"><span class="st">Modelos · não publicáveis</span><h2>Quatro famílias de template (A, B, C, D)</h2>
+<div class="nota r">Todos os modelos trazem o selo vermelho "MODELO · NÃO PUBLICAR" e texto de exemplo. Servem de molde; não são peças para o feed.</div>
+<div class="row s"><figure class=""><img src="img/A1-capa.png" alt="A1 Institucional · capa" loading="lazy"><figcaption>A1 Institucional · capa</figcaption></figure><figure class=""><img src="img/A2-conteudo.png" alt="A2 conteúdo" loading="lazy"><figcaption>A2 conteúdo</figcaption></figure><figure class=""><img src="img/A3-fechamento.png" alt="A3 fechamento" loading="lazy"><figcaption>A3 fechamento</figcaption></figure><figure class=""><img src="img/B1-pergunta.png" alt="B1 Educacional · pergunta" loading="lazy"><figcaption>B1 Educacional · pergunta</figcaption></figure><figure class=""><img src="img/B2-explicacao.png" alt="B2 explicação" loading="lazy"><figcaption>B2 explicação</figcaption></figure><figure class=""><img src="img/B3-encerramento.png" alt="B3 encerramento" loading="lazy"><figcaption>B3 encerramento</figcaption></figure><figure class=""><img src="img/C1-problema-beneficio.png" alt="C1 Conversão · problema e benefício" loading="lazy"><figcaption>C1 Conversão · problema e benefício</figcaption></figure><figure class=""><img src="img/C2-confianca-cta.png" alt="C2 confiança e CTA" loading="lazy"><figcaption>C2 confiança e CTA</figcaption></figure><figure class=""><img src="img/D-capa-modelo.png" alt="D capa de Reels · modelo" loading="lazy"><figcaption>D capa de Reels · modelo</figcaption></figure><figure class=""><img src="img/D-capa-modelo-guia.png" alt="D com zona segura da grade (3:4)" loading="lazy"><figcaption>D com zona segura da grade (3:4)</figcaption></figure></div></section>
+
+<section id="estado"><span class="st">Transparência</span><h2>Estado e limites</h2>
+<div class="nota r"><b>Nada aprovado.</b> Nenhum material foi aprovado pela AutoBrain, pelo Belino ou pelos sócios.</div>
+<table><tr><th>Design Loop (2 ciclos)</th><th>Resultado</th></tr>
+<tr><td>Direção de arte</td><td>Ciclo 1 reprovou; ciclo 2 aprovou com ressalvas</td></tr>
+<tr><td>Estratégia e conversão</td><td>Reprovou nos dois ciclos (narrativa sem método, prazo e quebra de objeções, que dependem de dados do Belino)</td></tr>
+<tr><td>Qualidade técnica e acessibilidade</td><td>Reprovou nos dois ciclos (logo sobre foto, "FACILITIES" pequeno, avatar raster). Correções posteriores sem nova avaliação</td></tr></table>
+<div class="nota">Pendências antes de qualquer publicação: autorização de imagem das pessoas, regiões atendidas, práticas reais da empresa, vetor oficial do logo, vídeos dos Reels. Detalhes em <code>MazyOS/social/DEPENDENCIAS.md</code> no repositório de trabalho.</div>
+<div class="cores"><div><i style="background:#1B2D55"></i>#1B2D55</div><div><i style="background:#0E1830"></i>#0E1830</div><div><i style="background:#F4F5F6"></i>#F4F5F6</div><div><i style="background:#5BB8F0"></i>#5BB8F0</div><div><i style="background:#2BB3A8"></i>#2BB3A8</div><div><i style="background:#157068"></i>#157068</div></div>
+<p>Fontes: Marcellus (títulos) e Hanken Grotesk (texto), licença OFL.</p></section>
+</body></html>
