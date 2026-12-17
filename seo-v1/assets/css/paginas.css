@@ -1,0 +1,63 @@
+/* Páginas internas de SEO (serviço e orçamento). Usa as variáveis e componentes do v4.css. */
+.pg-topo { padding: clamp(40px, 6vw, 72px) 0 clamp(28px, 4vw, 44px); background: var(--paper); border-bottom: 1px solid var(--line); }
+.crumbs { margin: 0 0 18px; font-size: .9375rem; color: var(--ink-2); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0; padding: 0; list-style: none; }
+.crumbs li + li::before { content: '/'; margin-right: 10px; color: var(--ink-2); }
+.crumbs a { display: inline-block; padding: 8px 0; text-underline-offset: 3px; }
+.pg-topo h1 { max-width: 20em; font-size: clamp(2rem, 4.6vw, 3.25rem); color: var(--navy); }
+.pg-topo .lead { max-width: 40em; margin: 20px 0 28px; font-size: 1.1875rem; color: var(--ink-2); }
+
+.prosa { padding: clamp(40px, 6vw, 72px) 0; }
+.prosa > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+.prosa .col { max-width: 46em; }
+.prosa h2 { margin: 56px 0 16px; font-size: clamp(1.625rem, 3vw, 2.125rem); color: var(--navy); }
+.prosa h2:first-child { margin-top: 0; }
+.prosa h3 { margin: 28px 0 8px; font-size: 1.1875rem; color: var(--ink); }
+.prosa p, .prosa li { color: var(--ink); }
+.prosa ul, .prosa ol { margin: 0 0 1.2em; padding-left: 1.25em; }
+.prosa li { margin-bottom: .5em; }
+.prosa a:not(.btn) { color: var(--sky-ink); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.prosa .caixa { margin: 28px 0; padding: 20px 22px; background: #E6ECF3; border-left: 4px solid var(--navy); border-radius: 0 var(--r) var(--r) 0; }
+.prosa .caixa p:last-child { margin-bottom: 0; }
+
+.tabela-rolagem { margin: 24px 0 8px; overflow-x: auto; }
+.tabela { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 1rem; }
+.tabela caption { text-align: left; padding-bottom: 10px; font-weight: 600; color: var(--ink-2); }
+.tabela th, .tabela td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.tabela thead th { background: var(--navy); color: var(--white); font-weight: 600; }
+.tabela tbody th { font-weight: 600; color: var(--navy); width: 22%; }
+
+.etapas { counter-reset: e; list-style: none; padding: 0; }
+.etapas li { counter-increment: e; position: relative; margin: 0 0 18px; padding: 0 0 0 52px; }
+.etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: var(--white); font-weight: 700; }
+.etapas strong { display: block; color: var(--navy); }
+
+.cta-bloco { padding: clamp(40px, 6vw, 64px) 0; background: var(--navy); color: var(--white); text-align: center; }
+.cta-bloco h2 { margin: 0 auto 12px; max-width: 22em; color: var(--white); font-size: clamp(1.625rem, 3.4vw, 2.375rem); }
+.cta-bloco p { max-width: 38em; margin: 0 auto 24px; color: rgba(255,255,255,.88); }
+.cta-bloco p:last-child { margin-bottom: 0; }
+
+.pg-faq { padding: clamp(40px, 6vw, 72px) 0; background: #E6ECF3; }
+.pg-faq h2 { margin-bottom: 8px; font-size: clamp(1.625rem, 3vw, 2.25rem); color: var(--navy); }
+.pg-faq .faq { border-top: 0; max-width: 46em; }
+.pg-faq .faq details { background: rgba(255,255,255,.65); }
+.pg-faq .faq details + details { margin-top: 8px; }
+.pg-faq .faq summary { padding: 12px 16px; }
+.pg-faq .faq details p { padding: 0 16px; max-width: none; }
+.pg-faq .faq a { color: var(--sky-ink); }
+
+.pg-form { padding: clamp(40px, 6vw, 72px) 0; }
+.pg-form .form { max-width: 560px; }
+
+.rel { margin: 36px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); }
+.rel p { margin: 0 0 6px; font-weight: 600; color: var(--ink-2); }
+.rel ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.rel a { display: inline-block; padding: 8px 0; }
+
+/* navegação principal: duas páginas comerciais no cabeçalho (some no celular, onde os links ficam no corpo e no rodapé) */
+.header .nav { display: flex; gap: 24px; margin-left: auto; }
+.header .nav a { padding: 12px 4px; font-weight: 500; color: var(--ink); }
+.header .nav a:hover, .header .nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+@media (max-width: 760px) { .header .nav { display: none; } }
+
+.hero .pend { margin: 20px auto 0; }
