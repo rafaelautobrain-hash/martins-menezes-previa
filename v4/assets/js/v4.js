@@ -9,7 +9,6 @@ window.dataLayer = window.dataLayer || [];
 const evento = (el, extra = {}) => window.dataLayer.push({ event: el.dataset.evt, posicao: el.dataset.pos, ...extra });
 
 $$('[data-wa]').forEach((a) => {
-  if (a.id !== 'wa-float' && !a.querySelector('.sr')) { const s = document.createElement('span'); s.className = 'sr'; s.textContent = ' (abre em nova aba)'; a.appendChild(s); }
   a.href = waLink(a.dataset.wa);
   a.target = '_blank';
   a.rel = 'noopener';
